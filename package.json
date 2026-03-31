@@ -1,0 +1,19 @@
+{
+  "name": "api-rate-limiter",
+  "version": "1.0.0",
+  "description": "Simple Express API to learn fixed-window rate limiting.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "keywords": [
+    "api",
+    "rate-limiting",
+    "express"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
